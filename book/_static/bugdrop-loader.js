@@ -167,7 +167,7 @@
   function loadBugDrop() {
     var s = document.createElement("script");
     s.src = "https://bugdrop.neonwatty.workers.dev/widget.v1.js";
-    s.dataset.repo = "TUDelft-books/CTB1310";
+    s.dataset.repo = "TUDelft-books/CTB3330";
     s.dataset.locale = "en";
     s.dataset.button = "false"; // hide floating pill; we open from menu
     s.addEventListener("error", function () {
