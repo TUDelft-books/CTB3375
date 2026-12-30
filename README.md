@@ -1,3 +1,3 @@
-# Structural Mechanics 4 book
+# Advanced Structural Mechanics book
 
-This book includes all the contents for the Structural Mechanics 4 book, which include online content for the TU Delft course Structural Mechanics 4.
+This book includes parts of the contents for the course CTB3375 Advanced Structural Mechanics, a 3rd year elective course in theBachelor programme of Civil Engineering at Delft University of Technology

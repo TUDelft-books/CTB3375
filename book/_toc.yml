@@ -6,8 +6,9 @@ parts:
     chapters:
     - file: instructions
     - file: contact_information
-    - url: https://brightspace.tudelft.nl/d2l/home/774714
+    - url: https://brightspace.tudelft.nl/d2l/home/870254
       title: Brightspace 📢
+# START REMOVE-FROM-RELEASE
   - caption: Asymmetrical and inhomogeous cross-sections
     chapters:
     - file: crosssection/unsymmetrical_bending.ipynb
@@ -19,55 +20,6 @@ parts:
     - file: work_energy/Interactive_V.ipynb
     - file: work_energy/Example_lecture_6_potential_energy_varying_EA.ipynb
     - file: work_energy/exercise_pot_energy.ipynb
-  - caption: Influence lines
-    chapters:
-    - file: influence_line/influence_line_simple/overview.md
-      sections:
-      - file: influence_line/influence_line_simple/Interactive_influence_line_simple_Av.ipynb
-      - file: influence_line/influence_line_simple/Interactive_influence_line_simple_Bv.ipynb
-      - file: influence_line/influence_line_simple/Interactive_influence_line_simple_M.ipynb
-      - file: influence_line/influence_line_simple/Interactive_influence_line_simple_V.ipynb
-      - file: influence_line/influence_line_simple/Interactive_influence_line_simple_w.ipynb
-      - file: influence_line/influence_line_simple/Interactive_influence_line_simple_phi.ipynb
-    - file: influence_line/influence_line_cantilever/overview.md
-      sections:
-      - file: influence_line/influence_line_cantilever/Interactive_influence_line_simple_M.ipynb
-      - file: influence_line/influence_line_cantilever/Interactive_influence_line_simple_V.ipynb
-      - file: influence_line/influence_line_cantilever/Interactive_influence_line_simple_w.ipynb
-      - file: influence_line/influence_line_cantilever/Interactive_influence_line_simple_phi.ipynb
-    - file: influence_line/influence_line_book/overview.md
-      sections:
-      - file: influence_line/influence_line_book/Interactive_influence_line_simple_Av.ipynb
-      - file: influence_line/influence_line_book/Interactive_influence_line_simple_M.ipynb
-      - file: influence_line/influence_line_book/Interactive_influence_line_simple_V.ipynb
-    - file: influence_line/influence_line_3sup/overview.md
-      sections:
-      - file: influence_line/influence_line_3sup/Interactive_influence_line_Av.ipynb
-      - file: influence_line/influence_line_3sup/Interactive_influence_line_Bv.ipynb
-      - file: influence_line/influence_line_3sup/Interactive_influence_line_M.ipynb
-      - file: influence_line/influence_line_3sup/Interactive_influence_line_V.ipynb
-      - file: influence_line/influence_line_3sup/Demo_class.ipynb
-      - file: influence_line/influence_line_3sup/Interactive_influence_line_envelope.ipynb
-    - file: influence_line/lesson1/lesson
-      sections:
-      - file: influence_line/lesson1/exercise1.md
-      - file: influence_line/lesson1/exercise2.md
-    - file: influence_line/lesson2/lesson.md
-      sections:
-      - file: influence_line/lesson2/exercise1.md
-      - file: influence_line/lesson2/exercise2.md
-    - file: influence_line/lesson3/lesson.md
-      sections:
-      - file: influence_line/lesson3/exercise1.md
-      - file: influence_line/lesson3/exercise2.md
-    - file: influence_line/lesson4/lesson
-      sections:
-      - file: influence_line/lesson4/exercise.md
-      - file: influence_line/lesson4/exercise2.md
-      - file: influence_line/lesson4/exercise3.md
-      - file: influence_line/lesson4/exercise4.md
-    - file: influence_line/exam/2026_04_15.md
-    - file: influence_line/exam/2026_06_17.md
   - caption: Plasticity
     chapters:
     - file: plasticity/plasticity1.ipynb
@@ -100,9 +52,9 @@ parts:
       - file: plasticity/lesson5/exercise3.md
     - file: plasticity/exam/2026_04_15.md
     - file: plasticity/exam/2026_06_17.md
-# START REMOVE-FROM-RELEASE
 # END REMOVE-FROM-RELEASE
   - caption: Miscellaneous
     chapters:
     - file: credits.md
     - file: changelog.md
+    - file: references.md
