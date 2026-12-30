@@ -84,7 +84,7 @@ sphinx:                                              # Options passed on to the 
     git_author_aliases:
       Tom van Woudenberg: Tom van Woudenberg - Verhoef
     git_author_exclude:
-      - CasparJungbacker
+      - 'CasparJungbacker'
       - 'github-actions[bot]'
     git_exclude_commits: []
     myst_links_external_new_tab: true
