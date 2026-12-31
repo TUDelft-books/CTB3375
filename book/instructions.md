@@ -3,7 +3,7 @@
 This TeachBook combines interactive content on all topics and theory on Work and Energy methods.
 
 ## Interactive features
-This TeachBook includes interactive coding features! Click {fa}`rocket` --> {guilabel}`Live Code` on the top right corner of interactive page to start up a python-kernel in your browser! Any interactions you do here are not stored. You can also download those pages as a notebook to apply the content on your own computer.
+This TeachBook includes interactive coding features! Click {fa}`rocket` --> {guilabel}`Live Code` on the top right corner of interactive page to start up a python-kernel in your browser!
 
 ## Spot a mistake?
 If you spot any mistakes, you can click on <img src="/_static/feedback.svg" height="1em" class="no-zoomies"> - <img src="/_static/icon_bugdrop.png" height="1em" class="no-zoomies"> `Send feedback` and report your issue. It'll be resolved soon!
