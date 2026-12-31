@@ -15,6 +15,7 @@ parts:
       sections:
       - file: plasticity_structural/instruction.md
       - file: plasticity_structural/example.md
+      - file: plasticity_structural/guided_exercise_1.md
 # END REMOVE-FROM-RELEASE
   - caption: Miscellaneous
     chapters:

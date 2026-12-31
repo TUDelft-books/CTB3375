@@ -76,6 +76,7 @@ sphinx:                                              # Options passed on to the 
     nb_execution_patterns_method: "only_include"
     nb_execution_includepatterns:
       - "plasticity_structural/example.md"
+      - "plasticity_structural/guided_exercise_1.md"
     nb_execution_show_tb: true
     tippy_enable_mathjax: false
     tippy_skip_anchor_classes:
