@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Gegenereerd door Microsoft Visio, SVG Export mechanism.svg Pagina-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="2.45136in" height="1.08646in"
+		viewBox="0 0 176.498 78.2254" xml:space="preserve" color-interpolation-filters="sRGB" class="st7">
+	<v:documentProperties v:langID="1043" v:metric="true" v:viewMarkup="false"/>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {stroke:#000000;stroke-dasharray:5.25,3.75;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st2 {fill:#00cc99;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st3 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st4 {fill:#800000;stroke:#ffffff;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st5 {fill:#800000;fill-opacity:0.5;stroke:#ffffff;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st6 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2}
+		.st7 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Pagina-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<g id="shape616-1" v:mID="616" v:groupContext="shape" transform="translate(45.2591,-66.9737) rotate(26.7136)">
+			<title>Blad.616</title>
+			<path d="M0 77.78 C41.28 73.11 81.66 80 105.37 77.78" class="st1"/>
+		</g>
+		<g id="shape617-4" v:mID="617" v:groupContext="shape" transform="translate(63.2784,-3.79181) rotate(-37.4785)">
+			<title>Blad.617</title>
+			<path d="M0 67.62 C27.8 87.47 56.47 74.84 77.85 67.62" class="st1"/>
+		</g>
+		<g id="group618-7" transform="translate(156.281,-61.5512)" v:mID="618" v:groupContext="group">
+			<title>Rol.618</title>
+			<g id="group619-8" transform="translate(0.261477,-2.83465)" v:mID="619" v:groupContext="group">
+				<title>Scharnier</title>
+				<g id="shape620-9" v:mID="620" v:groupContext="shape" transform="translate(2.79729,0)">
+					<title>Blad.620</title>
+					<path d="M0 78.23 L13.99 78.23 L6.99 66.89 L0 78.23 Z" class="st2"/>
+				</g>
+				<g id="shape621-11" v:mID="621" v:groupContext="shape" transform="translate(2.79729,156.451) rotate(180)">
+					<title>Blad.621</title>
+					<path d="M0 78.23 L2.8 78.23" class="st3"/>
+				</g>
+				<g id="shape622-14" v:mID="622" v:groupContext="shape" transform="translate(16.7838,0)">
+					<title>Blad.622</title>
+					<path d="M0 78.23 L2.8 78.23" class="st3"/>
+				</g>
+			</g>
+			<g id="shape623-17" v:mID="623" v:groupContext="shape">
+				<title>Blad.623</title>
+				<path d="M0 78.23 L19.84 78.23" class="st3"/>
+			</g>
+		</g>
+		<g id="shape631-20" v:mID="631" v:groupContext="shape" transform="translate(10.2963,-75.7244) rotate(3.76657E-07)">
+			<title>Onvervormde ligger.631</title>
+			<path d="M0 78.23 L155.91 78.23" class="st1"/>
+		</g>
+		<g id="group632-23" transform="translate(0.375,-64.3858)" v:mID="632" v:groupContext="group">
+			<title>Scharnieroplegging.632</title>
+			<g id="shape633-24" v:mID="633" v:groupContext="shape" transform="translate(2.83465,0)">
+				<title>Blad.633</title>
+				<path d="M0 78.23 L14.17 78.23 L7.09 66.89 L0 78.23 Z" class="st2"/>
+			</g>
+			<g id="shape634-26" v:mID="634" v:groupContext="shape" transform="translate(2.83465,156.451) rotate(180)">
+				<title>Blad.634</title>
+				<path d="M0 78.23 L2.83 78.23" class="st3"/>
+			</g>
+			<g id="shape635-29" v:mID="635" v:groupContext="shape" transform="translate(17.0079,0)">
+				<title>Blad.635</title>
+				<path d="M0 78.23 L2.83 78.23" class="st3"/>
+			</g>
+		</g>
+		<g id="shape636-32" v:mID="636" v:groupContext="shape" transform="translate(8.17026,-73.5984)">
+			<title>Scharnier.636</title>
+			<ellipse cx="2.12598" cy="76.0994" rx="2.12598" ry="2.12598" class="st4"/>
+		</g>
+		<g id="shape639-34" v:mID="639" v:groupContext="shape" transform="translate(102.296,-26.23)">
+			<title>Scharnier.639</title>
+			<ellipse cx="2.12598" cy="76.0994" rx="2.12598" ry="2.12598" class="st5"/>
+		</g>
+		<g id="shape647-36" v:mID="647" v:groupContext="shape" transform="translate(56.1176,-60.3444) rotate(36.0962)">
+			<title>Blad.647</title>
+			<path d="M0 77.78 C45.64 73.11 90.28 80 116.49 77.78" class="st6"/>
+		</g>
+		<g id="shape648-39" v:mID="648" v:groupContext="shape" transform="translate(54.1665,25.8887) rotate(-48.0062)">
+			<title>Blad.648</title>
+			<path d="M0 67.62 C32.97 87.47 66.98 74.84 92.34 67.62" class="st6"/>
+		</g>
+		<g id="shape645-42" v:mID="645" v:groupContext="shape" transform="translate(102.296,-4.97018)">
+			<title>Scharnier.645</title>
+			<ellipse cx="2.12598" cy="76.0994" rx="2.12598" ry="2.12598" class="st4"/>
+		</g>
+	</g>
+</svg>

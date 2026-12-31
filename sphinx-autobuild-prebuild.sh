@@ -8,6 +8,7 @@ CONF="book/conf.py"
 EXTENSION_PATH="sys.path.insert(0, os.path.join(os.path.dirname(__file__), '_ext'))"
 AUTHORS_SETTING="git_show_all_authors = False"
 
+bash "$SCRIPT_DIR/jupytext.sh"
 
 jupyter-book config sphinx book/
 

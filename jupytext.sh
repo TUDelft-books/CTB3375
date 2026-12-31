@@ -6,7 +6,7 @@ cd "$SCRIPT_DIR"
 
 # Only these Markdown files have generated notebook counterparts.
 notebooks=(
-  book/plasticity/incremental_analysis.ipynb
+  book/plasticity_structural/example.md
 )
 
-jupytext --update --to ipynb "${notebooks[@]}"
+jupytext --sync "${notebooks[@]}"

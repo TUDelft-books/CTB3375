@@ -1,0 +1,46 @@
+.cell > .cell_input + .cell_output,
+body:not(:has(.cell .CodeMirror)) .cell.tag_remove-output + :is(figure.glued-figure, .center-grid:has(figure.glued-figure)) {
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--pst-color-border, #d1d5da);
+  border-top: 0;
+  border-radius: 0 0 0.4rem 0.4rem;
+}
+
+.cell > .cell_input + .cell_output {
+  margin-top: 0 !important;
+}
+
+body:not(:has(.cell .CodeMirror)) .cell.tag_remove-output:has(+ figure.glued-figure, + .center-grid figure.glued-figure) {
+  margin-bottom: 0;
+}
+
+body:not(:has(.cell .CodeMirror)) .cell.tag_remove-output + :is(figure.glued-figure, .center-grid:has(figure.glued-figure)) {
+  margin-top: 0;
+}
+
+body:not(:has(.cell .CodeMirror)) .cell.tag_remove-output + .center-grid:has(figure.glued-figure) {
+  padding: 0.75rem 1rem !important;
+}
+
+.cell_input + .cell_output > .output:last-child > :last-child {
+  margin-bottom: 0;
+}
+
+.cell_input + .cell_output > .output.stream {
+  border: 0 !important;
+  overflow: visible;
+}
+
+.cell_input + .cell_output > .output.stream > .highlight {
+  background: transparent;
+  min-height: 0;
+}
+
+.cell_input + .cell_output > .output.stream > .highlight > pre {
+  background: transparent;
+  padding: 0;
+}
+
+.cell_input + .cell_output > .output.stream > .highlight > .copybtn {
+  top: 0;
+}

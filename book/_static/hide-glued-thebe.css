@@ -1,0 +1,3 @@
+body:has(.cell .CodeMirror) figure.glued-figure {
+  display: none;
+}

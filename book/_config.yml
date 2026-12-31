@@ -2,7 +2,7 @@ title: CTB3375 - Advanced Structural Mechanics
 author: Tom van Woudenberg - Verhoef
 
 execute:
-  execute_notebooks: "off"                           # Replace this if you want don't have notebooks with output and you want to add notebook output during build
+  execute_notebooks: cache
 
 html:
   baseurl :  "https://oit.tudelft.nl/CTB3375/2026"
@@ -17,7 +17,11 @@ sphinx:                                              # Options passed on to the 
     changelog_notifications: _ext/
     singlehtml_handlers: _ext/
   config:
+    redirects:
+      plasticity_structural: plasticity_structural/instruction.html
     language: en
+    suppress_warnings:
+      - design.steps
     html_js_files:
     - https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js # Required for live code: https://teachbooks.io/manual/features/live_code.html
     thebe_config:
@@ -70,7 +74,8 @@ sphinx:                                              # Options passed on to the 
         "\\negativeshear": "{\\underline{\\phantom{I}}}|\\overline{\\phantom{I}}"
     nb_execution_patterns_method: "only_include"
     nb_execution_includepatterns:
-      - "plasticity/incremental_analysis.md"
+      - "plasticity_structural/example.md"
+    nb_execution_show_tb: true
     tippy_enable_mathjax: false
     tippy_skip_anchor_classes:
       - headerlink
@@ -198,6 +203,13 @@ sphinx:                                              # Options passed on to the 
         options:
           align: center
           number: true
+      glued-figure:
+        base: "glue:figure"
+        options:
+          align: center
+          number: true
+          source: document
+          figclass: glued-figure
       compact-list:
         base: div
         argument: compact-list
