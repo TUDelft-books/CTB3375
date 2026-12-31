@@ -133,3 +133,5 @@ book/conf.py
 
 # Other stuff
 *.~vsdx
+
+book/plasticity/incremental_analysis.ipynb

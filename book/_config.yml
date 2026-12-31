@@ -68,6 +68,9 @@ sphinx:                                              # Options passed on to the 
       macros:
         "\\positiveshear": "\\overline{\\phantom{I}}|{\\underline{\\phantom{I}}}"
         "\\negativeshear": "{\\underline{\\phantom{I}}}|\\overline{\\phantom{I}}"
+    nb_execution_patterns_method: "only_include"
+    nb_execution_includepatterns:
+      - "plasticity/incremental_analysis.md"
     tippy_enable_mathjax: false
     tippy_skip_anchor_classes:
       - headerlink

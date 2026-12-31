@@ -1,5 +1,8 @@
 # first list the packages you wish to download from PyPI
 teachbooks
+sympy
+matplotlib
+numpy
 
 git+https://github.com/TeachBooks/TeachBooks-Favourites@all_authors #BUMP
 
