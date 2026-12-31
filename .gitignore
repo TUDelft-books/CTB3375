@@ -134,4 +134,5 @@ book/conf.py
 # Other stuff
 *.~vsdx
 
-book/plasticity/incremental_analysis.ipynb
+book/plasticity_structural/example.ipynb
+book/plasticity_structural/guided_exercise_1.ipynb
