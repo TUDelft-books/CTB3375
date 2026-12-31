@@ -11,6 +11,7 @@ html:
 sphinx:                                              # Options passed on to the underlying sphinx-parser
   local_extensions:
     image_checker: _ext/
+    matplotlib_config: _ext/
     bib_href: _ext/
     redirect_nav: _ext/
     html_linkcheck: _ext/
