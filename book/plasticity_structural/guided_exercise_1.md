@@ -210,25 +210,6 @@ M[-\frac{1}{2} \cdot q \cdot x^2 + 3 \cdot q \cdot x - 3 \cdot q]
 `````{admonition-end}
 `````
 
-% solution_start
-
-`````{worked-out-solution-start}
-
-Nothing needed to be adapted.
-
-`````
-
-```{code-cell}
-:tags: [disable-execution-cell]
-
-display(w.subs(sol_linear))
-display(M.subs(sol_linear))
-```
-
-`````{worked-out-solution-end}
-`````
-
-% solution_end
 
 So we now have our displacements and bendings moments for the linear case.
 
