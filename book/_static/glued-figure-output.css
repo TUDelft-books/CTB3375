@@ -1,0 +1,13 @@
+body:not(:has(.cell .CodeMirror)) .cell.tag_remove-output {
+  &:has(+ figure.glued-figure, + .center-grid figure.glued-figure) {
+    margin-bottom: 0;
+  }
+
+  & + :is(figure.glued-figure, .center-grid:has(figure.glued-figure)) {
+    margin-top: 0;
+    padding: 0.75rem 1rem !important;
+    border: 2px solid var(--pst-color-border, #d1d5da);
+    border-top: 0;
+    border-radius: 0 0 0.4rem 0.4rem;
+  }
+}
