@@ -2,7 +2,7 @@
 
 Up until now, we have been analysing the behaviour of beams on a structural level always for the linear case: we assume that if the load is doubled, all internal forces and displacements will also be doubled. However, this is not the case if we include plasticity: if the load is doubled we might exceed the elastic regime of parts of the structure. Consequently, the internal forces and displacements might not be doubled but there's a more complex relation.
 
-In this chapter we'll investigate how to analyse bilinear plasticity on a structural level for beams. Therefore, we'll make use of the differential equations and assume a bilinear moment-curvature relation with a plastic bending moment capacity $M_{\rm{pl}}$:
+In this chapter we'll investigate how to analyse bilinear plasticity on a structural level for beams. Therefore, we'll make use of the differential equations and assume a bilinear moment-curvature relation with a plastic bending moment capacity $M_{\rm{p}}$:
 
 ::::{grid-center}
 :::{grid-item-card} Linear $M-\kappa$
@@ -40,10 +40,10 @@ M\left(x\right) &= EI\left(x\right) \cdot \kappa\left(x\right) \\
 \end{align*}
 $$
 
-Which won't change in the case of bilinear plasticity. However, we'll limit the value of the bending moment to the plastic bending moment capacity $M_{\rm{pl}}$. At that point, we'll allow the curvature to increase indefinitely, which is visible as a kink in the deformed structure:
+Which won't change in the case of bilinear plasticity. However, we'll limit the value of the bending moment to the plastic bending moment capacity $M_{\rm{p}}$. At that point, we'll allow the curvature to increase indefinitely, which is visible as a kink in the deformed structure:
 
 ::::::{grid-center} 1 2 2 2
-:::::{grid-item-card} $M < M_{\rm{pl}}$
+:::::{grid-item-card} $M < M_{\rm{p}}$
 :columns: 12 6 6 6
 
 ::::{grid-center}
@@ -81,7 +81,7 @@ And the curvature has a one-to-one relation with the bending moment:
 ::::
 :::::
 
-:::::{grid-item-card} $M = M_{\rm{pl}}$
+:::::{grid-item-card} $M = M_{\rm{p}}$
 :columns: 12 6 6 6
 
 ::::{grid-center}
@@ -109,7 +109,7 @@ While the bending moment cannot exceed the plastic bending moment capacity:
 :::{grid-item}
 :columns: auto
 
-The curvature now doesn't have a one-to-one relation with the bending moment anymore, but can grow indefinitely where $M = M_{\rm{pl}}$:
+The curvature now doesn't have a one-to-one relation with the bending moment anymore, but can grow indefinitely where $M = M_{\rm{p}}$:
 
 ```{figure} ./instruction/bilinear_3.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/incremental
@@ -125,7 +125,7 @@ The curvature now doesn't have a one-to-one relation with the bending moment any
 To model the behaviour after the bending moment reaches the plastic bending moment capacity, we need to change the boundary / interface condition to reflect that the bending moment at that point is equal to the plastic bending moment capacity. At the same time, the kink can be modelled by adding a *plastic hinge* to the structure, thus removing the condition on a fixed or continuous slope at that point:
 
 ::::::{grid-center} 1 2 2 2
-:::::{grid-item-card} $M < M_{\rm{pl}}$
+:::::{grid-item-card} $M < M_{\rm{p}}$
 :columns: 12 6 6 6
 
 ```{figure-start} ./instruction/linear_1.svg
@@ -138,7 +138,7 @@ To model the behaviour after the bending moment reaches the plastic bending mome
 ```
 
 :::::
-:::::{grid-item-card} $M = M_{\rm{pl}}$
+:::::{grid-item-card} $M = M_{\rm{p}}$
 :columns: 12 6 6 6
 
 ```{figure-start} ./instruction/bilinear_1_1.svg
@@ -146,7 +146,7 @@ To model the behaviour after the bending moment reaches the plastic bending mome
 ```
 - $w_{\rm{left}} = 0$
 - $\cancel{\varphi_{\rm{right}} = 0}$
-- $M_{\rm{left}} = M_{\rm{pl}}$
+- $M_{\rm{left}} = M_{\rm{p}}$
 ```{figure-end}
 ```
 
